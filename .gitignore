@@ -1,0 +1,17 @@
+# dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# builds
+.next/
+dist/
+build/
+
+# environment
+.env
+.env.local
+
+# logs / os
+*.log
+.DS_Store
