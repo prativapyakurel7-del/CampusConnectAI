@@ -1,0 +1,1 @@
+CampusConnect AI MVP portfolio project. Services: frontend,user-service,course-service,event-service,notification-service,ai-service. Use as starter template.
